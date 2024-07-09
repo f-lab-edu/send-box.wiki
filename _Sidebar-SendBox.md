@@ -2,7 +2,7 @@
 
 ## [[📌 프로젝트 |Home]]
 
-## 개발 기록
+## 📋개발 기록
 
 - API 스펙
 
@@ -10,7 +10,7 @@
 - ERD
 
 
-## [[💻 개발 블로그|💻-개발 블로그]]
+## [[📰개발 블로그|📰-개발 블로그]]
 
 <details>
 <summary>1주차 Tech Post</summary>
@@ -45,11 +45,7 @@
 <summary>📚 1주차 주간 회고</summary>
 <div markdown="1">
 
-
 - [[🦸 WEEK 1 개인 회고록 강문성|🦸-WEEK-1-개인-회고록-강문성]]
-
-
-
 
 </div>
 </details>
