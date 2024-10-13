@@ -11,3 +11,4 @@
 - PR Template 설정
 - Issue Template 설정
 - NCP 개발 서버 생성
+- ERD 설계 완료
