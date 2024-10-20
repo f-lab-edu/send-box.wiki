@@ -2,17 +2,17 @@
 -- | -- | --
 /api/v1/login | POST | 로그인
 /api/v1/buyers/new | POST | 구매자 회원가입
-/api/v1/buyers?id={id} | GET | 구매자 정보 조회
+/api/v1/buyers | GET | 구매자 정보 조회
 /api/v1/sellers/new | POST | 판매자 회원가입
-/api/v1/sellers?id={id} | GET | 판매자 정보 조회
+/api/v1/sellers | GET | 판매자 정보 조회
 /api/v1/products/new | POST | 물품 등록
-/api/v1/products?id={id} | GET | 물품 정보 조회
+/api/v1/products | GET | 물품 정보 조회
 /api/v1/products | PUT | 물품 재고 업데이트
 /api/v1/orders/new | POST | 물품 주문 생성
-/api/v1/orders?id={id} | GET | 주문 상세 정보 조회
+/api/v1/orders/{orderId} | GET | 주문 상세 정보 조회
 /api/v1/orders/cancel | POST | 주문 취소
 /api/v1/reviews/new | POST | 텍스트 리뷰 작성
 /api/v1/products/popular | GET | 인기 물품 목록 제공
-/api/v1/products/recent?id={id} | GET | 최근 본 물품 목록 제공
+/api/v1/products/recent | GET | 최근 본 물품 목록 제공
 /api/v1/coupons/new | POST | 판매자가 쿠폰을 등록한다.
 /api/v1/coupons/issued/new | POST | 등록한 쿠폰을 발행한다.
