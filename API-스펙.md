@@ -12,7 +12,7 @@
 /orders/{orderId} | GET | 주문 상세 정보 조회
 /orders | DELETE | 주문 취소
 /reviews | POST | 텍스트 리뷰 작성
-/products/popular | GET | 인기 물품 목록 제공
-/products/recent/{userId} | GET | 최근 본 물품 목록 제공
-/coupons | POST | 판매자가 쿠폰을 등록한다.
-/coupons/issued | POST | 등록한 쿠폰을 발행한다.
+/popularProducts | GET | 인기 물품 목록 제공
+/recentProducts/{userId} | GET | 최근 본 물품 목록 제공
+/sellers/coupons | POST | 판매자가 쿠폰을 등록한다.
+/beyers/coupons | POST | 등록한 쿠폰을 발행한다.
