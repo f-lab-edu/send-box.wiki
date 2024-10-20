@@ -1,10 +1,8 @@
-### API 엔드포인트 정리
-
 엔드포인트 URL | 메서드 | 설명
 -- | -- | --
 /api/v1/login | POST | 로그인
 /api/v1/buyers/new | POST | 구매자 회원가입
-/api/v1/buyers?={id} | GET | 구매자 정보 조회
+/api/v1/buyers?id={id} | GET | 구매자 정보 조회
 /api/v1/sellers/new | POST | 판매자 회원가입
 /api/v1/sellers?id={id} | GET | 판매자 정보 조회
 /api/v1/products/new | POST | 물품 등록
