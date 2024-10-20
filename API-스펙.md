@@ -14,5 +14,5 @@
 /reviews | POST | 텍스트 리뷰 작성
 /popularProducts | GET | 인기 물품 목록 제공
 /recentProducts/{userId} | GET | 최근 본 물품 목록 제공
-/sellers/coupons | POST | 판매자가 쿠폰을 등록한다.
-/buyers/coupons | POST | 등록한 쿠폰을 발행한다.
+/sellers/{sellerId}/coupons | POST | 판매자가 쿠폰을 등록한다.
+/buyers/{buyerId}/coupons | POST | 등록한 쿠폰을 발행한다.
