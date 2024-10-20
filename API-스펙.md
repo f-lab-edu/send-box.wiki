@@ -1,14 +1,15 @@
+### API 엔드포인트 정리
+
 엔드포인트 URL | 메서드 | 설명
 -- | -- | --
+/api/v1/login | POST | 로그인
 /api/v1/buyers/new | POST | 구매자 회원가입
 /api/v1/buyers?={id} | GET | 구매자 정보 조회
 /api/v1/sellers/new | POST | 판매자 회원가입
 /api/v1/sellers?id={id} | GET | 판매자 정보 조회
-/api/v1/coupons/welcome | POST | 회원가입 시 환영 쿠폰 발행
 /api/v1/products/new | POST | 물품 등록
-/api/v1/products?id={id} | GET | 물품 재고 확인
-/api/v1/products/{id} | PUT | 물품 재고 업데이트
-/api/v1/products/history?id={id} | GET | 물품 변경 이력 조회
+/api/v1/products?id={id} | GET | 물품 정보 조회
+/api/v1/products | PUT | 물품 재고 업데이트
 /api/v1/orders/new | POST | 물품 주문 생성
 /api/v1/orders?id={id} | GET | 주문 상세 정보 조회
 /api/v1/orders/cancel | POST | 주문 취소
