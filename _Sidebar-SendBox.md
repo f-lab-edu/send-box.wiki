@@ -48,11 +48,22 @@
 <details>
 <summary>📚 1주차 주간 회고</summary>
 <div markdown="1">
-
 - [[🦸 WEEK 1 개인 회고록 강문성|🦸-WEEK-1-개인-회고록-강문성]]
-- [[🦸 WEEK 2 개인 회고록 강문성|🦸-WEEK-2-개인-회고록-강문성]]
-- [[🦸 WEEK 3 개인 회고록 강문성|🦸-WEEK-3-개인-회고록-강문성]]
-- [[🦸 WEEK 4 개인 회고록 강문성|🦸-WEEK-4-개인-회고록-강문성]]
-
 </div>
+
+<summary>📚 2주차 주간 회고</summary>
+<div markdown="1">
+- [[🦸 WEEK 1 개인 회고록 강문성|🦸-WEEK-1-개인-회고록-강문성]]
+</div>
+
+<summary>📚 3주차 주간 회고</summary>
+<div markdown="1">
+- [[🦸 WEEK 1 개인 회고록 강문성|🦸-WEEK-1-개인-회고록-강문성]]
+</div>
+
+<summary>📚 4주차 주간 회고</summary>
+<div markdown="1">
+- [[🦸 WEEK 1 개인 회고록 강문성|🦸-WEEK-1-개인-회고록-강문성]]
+</div>
+
 </details>
